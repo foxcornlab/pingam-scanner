@@ -1,0 +1,1 @@
+[{"forgeops":false,"host":"am-prod-1","pingidm":true,"top_level_registration":"yes","version":"8.1.1"},{"forgeops":false,"host":"am-prod-2","pingidm":true,"top_level_registration":"no","version":"7.5.3"},{"forgeops":true,"host":"am-stage-1","pingidm":false,"top_level_registration":"unknown","version":"8.1.2"}]
